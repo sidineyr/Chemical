@@ -6,19 +6,19 @@ Acompanhar a indexação do portal de Química.
 
 ## Feito
 
-O README registra https://sidineyr.github.io/Chemical/ com C maiúsculo.
+A URL https://sidineyr.github.io/Chemical/ coincide na canonical e nos sitemaps local e central. O [robots.txt](https://sidineyr.github.io/robots.txt) permite rastreamento. Conferência no código em 14/12/2026.
 
 ## Pendente
 
-Conferir a capitalização em canonical, sitemap e links.
+Conferir a resposta publicada e o arquivo de verificação.
 
 ## Bloqueado
 
-Indexação efetiva sem confirmação do Search Console.
+A inclusão no índice depende de confirmação no Search Console.
 
 ## Próximo passo
 
-Testar as URLs publicadas e consultar a inspeção do Google.
+Inspecionar a URL publicada. Reabrir a revisão de configuração apenas se houver alteração ou erro.
 
 ## Links
 
