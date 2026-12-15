@@ -1,5 +1,7 @@
 # Chemical
 
+**Produto educacional.** Para distinguir um modelo químico do fenômeno que ele representa, escolha uma simulação. Faça uma previsão, mude uma variável e registre o que o modelo deixa de explicar.
+
 🌐 **Site publicado:** https://sidineyr.github.io/Chemical/
 
 Portal aberto de ensino de Química para o Ensino Médio brasileiro: aulas, animações, simulações, jogos, exercícios propostos e avaliação formativa.
